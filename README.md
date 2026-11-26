@@ -1,14 +1,15 @@
-# TechView Africa — Synthetic PDF Compression Test Pack (v1)
+# Synthetic PDF Compression Test Pack (v1)
 
-This repository is a stable public download location for one synthetic test pack,
-published as an unchanged ZIP release asset. It contains only this test pack and
-this README. It is **not** part of the TechView Africa application codebase and
-holds no source code, configuration, credentials or private content.
+This repository is a stable public download location for one synthetic test
+pack, published as an unchanged ZIP release asset. It contains only this test
+pack and this README. It is **not** part of any application codebase and holds
+no source code, configuration, credentials or private content.
 
 The pack is a set of **fictional** test fixtures created to explore how PDF
-compression presets change file size and small-text legibility. Every name,
-amount, reference and stamp graphic is invented. These are not official or real
-documents.
+compression presets change file size and small-text legibility. It was produced
+as reproducible primary evidence for a published technology article on
+compressing scanned PDFs. Every name, amount, reference and stamp graphic is
+invented. These are not official or real documents.
 
 ## Download
 
@@ -95,4 +96,4 @@ change hashes and byte counts.
 
 ## Attribution
 
-TechView Africa synthetic test, generated with code. All content is fictional.
+Synthetic test pack, generated with code. All content is fictional.
